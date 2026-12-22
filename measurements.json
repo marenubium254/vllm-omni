@@ -1,0 +1,170 @@
+{
+  "red": {
+    "trace": [
+      [
+        5038,
+        2,
+        "0224c14812c1bd0922514601a18323edef1aed12e46c7827272543ef9bccee4a"
+      ],
+      [
+        7435,
+        4,
+        "2559fd1eb90a3b08d05f03aa6c7049e12e3acaa7724b2663c5a6cd755033cb94"
+      ]
+    ],
+    "prompt": "Change the color of the rabbit's fur in image 1 to match the solid color in image 2. Keep the same rabbit, pose and background.",
+    "seed": 42,
+    "steps": 10,
+    "seconds": 322.869037041,
+    "peak_mib": 6869.04248046875,
+    "torch": "2.14.0+cu132",
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "ordered_inputs": [
+      "rabbit",
+      "red"
+    ],
+    "mae_vs_red": 0.0,
+    "output_sha256": "5c151c1756f79e51aa6a1070461125b18a7eed524b032129665f3ab4a314ccc4"
+  },
+  "blue": {
+    "trace": [
+      [
+        5038,
+        2,
+        "0224c14812c1bd0922514601a18323edef1aed12e46c7827272543ef9bccee4a"
+      ],
+      [
+        7435,
+        4,
+        "f88b62d3a9155bfff11ba2859b54a2991004ee9c5c8ebb36f1da51d48fc39b4e"
+      ]
+    ],
+    "prompt": "Change the color of the rabbit's fur in image 1 to match the solid color in image 2. Keep the same rabbit, pose and background.",
+    "seed": 42,
+    "steps": 10,
+    "seconds": 319.69711517300004,
+    "peak_mib": 6866.64111328125,
+    "torch": "2.14.0+cu132",
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "ordered_inputs": [
+      "rabbit",
+      "blue"
+    ],
+    "mae_vs_red": 51.871238425925924,
+    "output_sha256": "6180429866c1d53e31166c8e48c0dd12f8e9e656c314e34bc4f90bd5adf875ab"
+  },
+  "repeat": {
+    "trace": [
+      [
+        5038,
+        2,
+        "0224c14812c1bd0922514601a18323edef1aed12e46c7827272543ef9bccee4a"
+      ],
+      [
+        7435,
+        4,
+        "2559fd1eb90a3b08d05f03aa6c7049e12e3acaa7724b2663c5a6cd755033cb94"
+      ]
+    ],
+    "prompt": "Change the color of the rabbit's fur in image 1 to match the solid color in image 2. Keep the same rabbit, pose and background.",
+    "seed": 42,
+    "steps": 10,
+    "seconds": 310.85750345200006,
+    "peak_mib": 6866.64111328125,
+    "torch": "2.14.0+cu132",
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "ordered_inputs": [
+      "rabbit",
+      "red"
+    ],
+    "mae_vs_red": 0.0,
+    "output_sha256": "5c151c1756f79e51aa6a1070461125b18a7eed524b032129665f3ab4a314ccc4"
+  },
+  "single": {
+    "trace": [
+      [
+        5038,
+        2,
+        "0224c14812c1bd0922514601a18323edef1aed12e46c7827272543ef9bccee4a"
+      ]
+    ],
+    "prompt": "Change the color of the rabbit's fur in image 1 to match the solid color in image 2. Keep the same rabbit, pose and background.",
+    "seed": 42,
+    "steps": 10,
+    "seconds": 277.455731526,
+    "peak_mib": 6343.87548828125,
+    "torch": "2.14.0+cu132",
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "ordered_inputs": [
+      "rabbit"
+    ],
+    "mae_vs_red": 34.291946976273145,
+    "output_sha256": "12e4fd23f0fa69f1dab1cd8e81784d4ff50aca756b4959629d3909bb00ce3421"
+  },
+  "swap": {
+    "trace": [
+      [
+        2397,
+        2,
+        "7da67b31918ffaca6413e79b8e1af64b0aff802f2a614b0387330442ce4c16e5"
+      ],
+      [
+        7435,
+        4,
+        "17f761bdfb4d71ab1c329eb7bf191f0985a0ad7d62b1242aa9d00957c9c8ee28"
+      ]
+    ],
+    "prompt": "Change the color of the rabbit's fur in image 1 to match the solid color in image 2. Keep the same rabbit, pose and background.",
+    "seed": 42,
+    "steps": 10,
+    "seconds": 324.587288382,
+    "peak_mib": 6867.19873046875,
+    "torch": "2.14.0+cu132",
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "ordered_inputs": [
+      "red",
+      "rabbit"
+    ],
+    "mae_vs_red": 43.573361997251155,
+    "output_sha256": "36783b20c6259ed6d49ab1f7a25ffd7ff7e65cf11d24e0792967772f2e9279af"
+  },
+  "four": {
+    "trace": [
+      [
+        5038,
+        2,
+        "0224c14812c1bd0922514601a18323edef1aed12e46c7827272543ef9bccee4a"
+      ],
+      [
+        7435,
+        4,
+        "2559fd1eb90a3b08d05f03aa6c7049e12e3acaa7724b2663c5a6cd755033cb94"
+      ],
+      [
+        9832,
+        6,
+        "16827b7260f5ae5c54941ae7a17fe87d4ee120eb0cef107daedfa81f292a633e"
+      ],
+      [
+        12229,
+        8,
+        "023373f87560d4fa2293ea3d7434cba92a38fe27666ce0831642e1705778c1d6"
+      ]
+    ],
+    "prompt": "Change the color of the rabbit's fur in image 1 to match the solid color in image 2. Keep the same rabbit, pose and background.",
+    "seed": 42,
+    "steps": 10,
+    "seconds": 420.7541563499999,
+    "peak_mib": 7979.03857421875,
+    "torch": "2.14.0+cu132",
+    "gpu": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "ordered_inputs": [
+      "rabbit",
+      "red",
+      "blue",
+      "green"
+    ],
+    "mae_vs_red": 44.84178557219329,
+    "output_sha256": "6742356f7f6d1e661a494cb6304deb9bf07c064844c8cc8a5b5a9ca1058cdae2"
+  }
+}
